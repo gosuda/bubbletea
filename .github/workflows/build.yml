@@ -34,7 +34,7 @@ jobs:
       - name: Lint
         uses: golangci/golangci-lint-action@ba0d7d2ec06a0ea1cb5fa41b2e4a3ab91d21278a
         with:
-          version: v2.9
+          version: v2.16.0
           args: --config=.golangci.yml --timeout=10m ./...
       - name: Set up Go for examples
         if: github.actor != 'dependabot[bot]'
